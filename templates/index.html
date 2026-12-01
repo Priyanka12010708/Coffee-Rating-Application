@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Coffee | Rating App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="hero">
+        <nav>
+            <div class="brand">☕ THE GREAT COFFEE</div>
+            <span class="nav-label">COFFEE RATING APP</span>
+        </nav>
+        <div class="hero-content">
+            <span class="eyebrow">DISCOVER YOUR FAVOURITE</span>
+            <h1>Every Coffee Has<br>A Story.</h1>
+            <p>Explore, vote and help us find the most loved coffee.</p>
+            <a href="#coffee-list" class="explore">Explore Coffees ↓</a>
+        </div>
+    </header>
+
+    <main class="container" id="coffee-list">
+        <section class="section-heading">
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2>Rate Your Favourite</h2>
+            <p>Choose a coffee and cast your vote!</p>
+        </section>
+
+        <div class="stats">
+            <div class="stat-box">
+                <span>☕</span>
+                <div><strong id="totalCoffees">0</strong><small>Coffee Varieties</small></div>
+            </div>
+            <div class="stat-box">
+                <span>❤️</span>
+                <div><strong id="totalVotes">0</strong><small>Total Votes</small></div>
+            </div>
+        </div>
+
+        <div id="coffeeGrid" class="coffee-grid">
+            <p class="loading">Loading coffee menu...</p>
+        </div>
+        <p id="status" role="status"></p>
+    </main>
+
+    <footer>
+        <h3>☕ THE GREAT COFFEE</h3>
+        <p>Made with love and coffee.</p>
+        <small>Powered by Python, Flask and SQLite</small>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
